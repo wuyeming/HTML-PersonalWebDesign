@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录</title>
+    <link rel="stylesheet" href="./css/styles1.css">
+    <style>
+        .container {
+            max-width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #fac74691;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.173);
+        }
+
+        h2 {
+            color: rgb(8, 57, 0);
+            text-align: center;
+            font-weight: 900;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>登录</h2>
+        <form>
+            <label for="username">账号</label>
+            <input type="text" id="logUN" name="username" placeholder="请输入账号" required>
+            <div class="password">密码
+                <input type="password" id='logPW' placeholder=" 请输入密码" required>
+            </div>
+            <input type="checkbox" name="hobby" id="">保存密码
+            <input type="checkbox" name="hobby" id="">自动登录
+            <input type="submit" id="loginButton" value="登录" onclick="login()">
+            <input type="checkbox" name="y/n" id="agree">已阅读并同意<a href="./useragreement.html">用户协议</a>和<a href="./privacypolicy.html">隐私政策</a>
+            <div class="style2">
+                没有账号？<a href="./register.html">点我注册</a>
+            </div>
+        </form>
+    </div>
+    <script>
+        function login() {
+            let logUN = document.getElementById('logUN').value;
+            let logPW = document.getElementById('logPW').value;
+            if (logUN === "" || logPW === "") {
+                alert("请输入用户名或密码。");
+            } else {
+                if (logUN in localStorage) {
+                    let password = localStorage[logUN];
+                    if (logPW === password) {
+                        alert("登录成功！");
+                        window.location.href = './introduction.html'
+                        document.getElementById('logUN').value = "";
+                        document.getElementById('logPW').value = "";
+                    } else {
+                        alert("密码错误！");
+                    }
+                } else {
+                    alert("用户不存在。");
+                }
+            }
+        }
+    </script>
+
+
+
+
+    </script>
+</body>
+
+</html>

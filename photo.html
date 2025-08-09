@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>个人相册</title>
+    <style>
+        body{
+            padding: 0px;
+            margin: 0px;
+            background-image: url(./img/photo.jpg);
+        }
+        #box4{
+            width: 100%;
+            height:55px;
+            background-color: rgb(175, 240, 255,0.5);
+            float: left;
+            display: flex;
+            justify-content: center;
+            padding-top: 20px;
+        }
+        #btn1{
+            border-radius: 15px;
+            position: relative;
+            color: #ffffff;
+            background-color: rgb(255, 94, 0);
+            width: 110px;
+            height: 30px;
+            border: none;
+        }
+        #box{width: 250px;
+            height: 350px;
+            position: fixed;
+            left: 0;
+            right: 0;
+            top:0;
+            bottom: 0;
+            margin: auto;
+            transform-style: preserve-3d;
+            transform: rotateX(0deg) rotateY(0deg);
+            animation: move 20s linear infinite;
+           }
+           #box:hover {
+	        animation-play-state: paused;
+	        cursor: pointer;
+        }
+        #box img{width: 250px;
+                 height: 350px;
+                 position: absolute;
+                 left: 0;
+                 top: 0;
+        }
+        #box img:nth-child(1){
+            transform: rotateY(0deg) translateZ(550px);}
+        #box img:nth-child(2){
+            transform: rotateY(40deg) translateZ(550px);}
+        #box img:nth-child(3){
+            transform: rotateY(80deg) translateZ(550px);}
+        #box img:nth-child(4){
+            transform: rotateY(120deg) translateZ(550px);}
+        #box img:nth-child(5){
+            transform: rotateY(160deg) translateZ(550px);}
+        #box img:nth-child(6){
+            transform: rotateY(200deg) translateZ(550px);}
+        #box img:nth-child(7){
+            transform: rotateY(240deg) translateZ(550px);}
+        #box img:nth-child(8){
+            transform: rotateY(280deg) translateZ(550px);}
+        #box img:nth-child(9){
+            transform: rotateY(320deg) translateZ(550px);}
+		@keyframes move {
+		    0%{transform: rotateX(0deg) rotateY(0deg);}
+		    25%{transform: rotateX(-10deg) rotateY(180deg);}
+		    50%{transform: rotateX(0deg) rotateY(360deg);}
+		    75%{transform: rotateX(10deg) rotateY(540deg);}
+		    100%{transform: rotateX(0deg) rotateY(720deg);}
+		
+		}
+        title{
+            text-align: center;
+            color: aliceblue;
+        }
+    </style>
+
+</head>
+<body>
+    <div id="box4">
+        <div>
+            <button id="btn1"onclick="jump()">返回主页</button>
+        </div>
+        <script>
+         function jump(){
+        window.location.href="introduction.html";
+        window.event.returnValue=false; 
+       }
+        </script>
+    </div>
+    <div id="box5">
+            <div id="box">
+                    <img src="./img/1.jpg">
+                    <img src="./img/2.jpg">
+                    <img src="./img/3.jpg">
+                    <img src="./img/4.jpg">
+                    <img src="./img/5.jpg">
+                    <img src="./img/6.jpg">
+                    <img src="./img/7.jpg">
+                    <img src="./img/8.jpg">
+                    <img src="./img/9.jpg">
+                </div>
+    </div>
+</body>
+</html>

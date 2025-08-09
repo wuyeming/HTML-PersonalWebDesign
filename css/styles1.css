@@ -1,0 +1,49 @@
+body {
+    background-image: url('../img/body01.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+input:focus {
+    background-color: #fff41e81;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="submit"] {
+    position: relative;
+    width: 100%;
+    padding: 10px;
+    color: rgb(8, 57, 0);
+    margin: 10px 0;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-weight: 900;
+}
+
+input[type="submit"] {
+    background-color: #82af4c;
+    color: #fff;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #82a045;
+}
+
+.style1 {
+    color: rgb(8, 57, 0);
+    font-weight: 900;
+}
+
+.style2 {
+    text-align: right;
+}

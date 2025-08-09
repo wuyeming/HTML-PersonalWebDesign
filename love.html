@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>兴趣爱好</title>
+    <style>
+        body {
+            background-image: url(./img/love.jpg);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .signature {
+            font-size: 24px;
+            color: #000000;
+            border-top: 4px solid #ff4000;
+            padding: 20px;
+            margin: 50px auto;
+            background-color: #fffccaa6;
+            border-radius: 8px;
+            max-width: 800px;
+            text-align: center;
+        }
+        .top{
+            color: #000000;
+        }
+        .btn1{
+            border-radius: 15px;
+            position: relative;
+            color: #ffffff;
+            background-color: rgb(255, 89, 0);
+            width: 110px;
+            height: 30px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="signature">
+        <h1 class="top">兴趣爱好</h1>
+        <p>计算机</p>
+        <p>虚幻引擎5</p>
+        <p>各种炫酷电脑硬件</p>
+        <p>运动</p>
+        <button class="btn1" onclick="jump()">返回主页</button>
+    </div>
+    <script>
+        function jump(){
+        window.location.href="./introduction.html";
+        window.event.returnValue=false; 
+       }
+    </script>
+</body>
+</html>
